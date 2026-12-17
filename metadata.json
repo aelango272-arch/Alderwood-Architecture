@@ -1,0 +1,6 @@
+{
+  "name": "Alderwood Architecture",
+  "description": "Commercial architecture, adaptive reuse, and workplace engineering studio in Seattle and Portland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
